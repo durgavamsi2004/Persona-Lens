@@ -1,0 +1,75 @@
+{"id": 1, "type": "agent", "ts": 1795814038.953773, "agent": "narrator", "status": "waiting", "action": "Waiting for the first finding", "journey": ""}
+{"id": 2, "type": "agent", "ts": 1795814039.0300288, "agent": "analyst", "status": "waiting", "action": "Waiting for the persona agents", "journey": ""}
+{"id": 3, "type": "agent", "ts": 1795814039.046322, "agent": "elderly", "status": "working", "action": "Starting website page 1 of 1: https://app.hackpro.in/", "journey": "website"}
+{"id": 4, "type": "agent", "ts": 1795814039.061905, "agent": "first_time", "status": "working", "action": "Starting website page 1 of 1: https://app.hackpro.in/", "journey": "website"}
+{"id": 5, "type": "agent", "ts": 1795814039.0836678, "agent": "low_vision", "status": "working", "action": "Starting website page 1 of 1: https://app.hackpro.in/", "journey": "website"}
+{"id": 6, "type": "agent", "ts": 1795814039.0948956, "agent": "non_native", "status": "working", "action": "Starting website page 1 of 1: https://app.hackpro.in/", "journey": "website"}
+{"id": 7, "type": "agent", "ts": 1795814039.1039977, "agent": "power", "status": "working", "action": "Starting website page 1 of 1: https://app.hackpro.in/", "journey": "website"}
+{"id": 8, "type": "progress", "ts": 1795814039.110655, "progress": {"done": 0, "total": 5, "persona": "Harold", "journey": "website page 1 of 1", "phase": "Auditing pages"}}
+{"id": 9, "type": "progress", "ts": 1795814039.1197908, "progress": {"done": 0, "total": 5, "persona": "Maya", "journey": "website page 1 of 1", "phase": "Auditing pages"}}
+{"id": 10, "type": "progress", "ts": 1795814039.135477, "progress": {"done": 0, "total": 5, "persona": "Priya", "journey": "website page 1 of 1", "phase": "Auditing pages"}}
+{"id": 11, "type": "progress", "ts": 1795814039.1487525, "progress": {"done": 0, "total": 5, "persona": "Luca", "journey": "website page 1 of 1", "phase": "Auditing pages"}}
+{"id": 12, "type": "progress", "ts": 1795814039.1608129, "progress": {"done": 0, "total": 5, "persona": "Dev", "journey": "website page 1 of 1", "phase": "Auditing pages"}}
+{"id": 13, "type": "agent", "ts": 1795814041.1577983, "agent": "low_vision", "status": "working", "action": "Opening a browser for a read-only page audit", "journey": "website"}
+{"id": 14, "type": "agent", "ts": 1795814041.1841762, "agent": "first_time", "status": "working", "action": "Opening a browser for a read-only page audit", "journey": "website"}
+{"id": 15, "type": "agent", "ts": 1795814041.2005038, "agent": "elderly", "status": "working", "action": "Opening a browser for a read-only page audit", "journey": "website"}
+{"id": 16, "type": "agent", "ts": 1795814041.2176986, "agent": "power", "status": "working", "action": "Opening a browser for a read-only page audit", "journey": "website"}
+{"id": 17, "type": "agent", "ts": 1795814041.2362747, "agent": "non_native", "status": "working", "action": "Opening a browser for a read-only page audit", "journey": "website"}
+{"id": 18, "type": "agent", "ts": 1795814042.6341515, "agent": "first_time", "status": "working", "action": "Page loaded; collecting form, text, image, and control details", "journey": "website"}
+{"id": 19, "type": "agent", "ts": 1795814042.6701217, "agent": "non_native", "status": "working", "action": "Page loaded; collecting form, text, image, and control details", "journey": "website"}
+{"id": 20, "type": "agent", "ts": 1795814042.6907089, "agent": "elderly", "status": "working", "action": "Page loaded; collecting form, text, image, and control details", "journey": "website"}
+{"id": 21, "type": "agent", "ts": 1795814042.704031, "agent": "first_time", "status": "working", "action": "Collected 2 fields, 4 controls, and 2 images", "journey": "website"}
+{"id": 22, "type": "agent", "ts": 1795814042.7203364, "agent": "low_vision", "status": "working", "action": "Page loaded; collecting form, text, image, and control details", "journey": "website"}
+{"id": 23, "type": "agent", "ts": 1795814042.7700398, "agent": "power", "status": "working", "action": "Page loaded; collecting form, text, image, and control details", "journey": "website"}
+{"id": 24, "type": "agent", "ts": 1795814042.8003242, "agent": "non_native", "status": "working", "action": "Collected 2 fields, 4 controls, and 2 images", "journey": "website"}
+{"id": 25, "type": "agent", "ts": 1795814042.9897795, "agent": "elderly", "status": "working", "action": "Collected 2 fields, 5 controls, and 2 images", "journey": "website"}
+{"id": 26, "type": "agent", "ts": 1795814043.027082, "agent": "low_vision", "status": "working", "action": "Collected 2 fields, 5 controls, and 2 images", "journey": "website"}
+{"id": 27, "type": "agent", "ts": 1795814043.1601546, "agent": "power", "status": "working", "action": "Collected 2 fields, 4 controls, and 2 images", "journey": "website"}
+{"id": 28, "type": "agent", "ts": 1795814043.3138406, "agent": "first_time", "status": "working", "action": "Checking accessible names on form fields", "journey": "website"}
+{"id": 29, "type": "agent", "ts": 1795814043.408695, "agent": "first_time", "status": "working", "action": "Checked field labels; 2 need attention", "journey": "website"}
+{"id": 30, "type": "agent", "ts": 1795814043.443679, "agent": "first_time", "status": "working", "action": "Checking text size and control contrast", "journey": "website"}
+{"id": 31, "type": "agent", "ts": 1795814043.469159, "agent": "first_time", "status": "working", "action": "Checked readability; smallest text is 12px and 17 text/control items have low contrast", "journey": "website"}
+{"id": 32, "type": "agent", "ts": 1795814043.531625, "agent": "first_time", "status": "working", "action": "Checking keyboard semantics and target sizes", "journey": "website"}
+{"id": 33, "type": "agent", "ts": 1795814043.7500732, "agent": "non_native", "status": "working", "action": "Checking accessible names on form fields", "journey": "website"}
+{"id": 34, "type": "agent", "ts": 1795814043.954988, "agent": "low_vision", "status": "working", "action": "Checking accessible names on form fields", "journey": "website"}
+{"id": 35, "type": "agent", "ts": 1795814044.084829, "agent": "elderly", "status": "working", "action": "Checking accessible names on form fields", "journey": "website"}
+{"id": 36, "type": "agent", "ts": 1795814044.1142366, "agent": "non_native", "status": "working", "action": "Checked field labels; 2 need attention", "journey": "website"}
+{"id": 37, "type": "agent", "ts": 1795814044.1347315, "agent": "low_vision", "status": "working", "action": "Checked field labels; 2 need attention", "journey": "website"}
+{"id": 38, "type": "agent", "ts": 1795814044.156619, "agent": "low_vision", "status": "working", "action": "Checking text size and control contrast", "journey": "website"}
+{"id": 39, "type": "agent", "ts": 1795814044.1705973, "agent": "elderly", "status": "working", "action": "Checked field labels; 2 need attention", "journey": "website"}
+{"id": 40, "type": "agent", "ts": 1795814044.189756, "agent": "non_native", "status": "working", "action": "Checking text size and control contrast", "journey": "website"}
+{"id": 41, "type": "agent", "ts": 1795814044.205903, "agent": "power", "status": "working", "action": "Checking accessible names on form fields", "journey": "website"}
+{"id": 42, "type": "agent", "ts": 1795814044.2169485, "agent": "low_vision", "status": "working", "action": "Checked readability; smallest text is 12px and 19 text/control items have low contrast", "journey": "website"}
+{"id": 43, "type": "agent", "ts": 1795814044.2294736, "agent": "elderly", "status": "working", "action": "Checking text size and control contrast", "journey": "website"}
+{"id": 44, "type": "agent", "ts": 1795814044.2424533, "agent": "non_native", "status": "working", "action": "Checked readability; smallest text is 12px and 17 text/control items have low contrast", "journey": "website"}
+{"id": 45, "type": "agent", "ts": 1795814044.256758, "agent": "power", "status": "working", "action": "Checked field labels; 2 need attention", "journey": "website"}
+{"id": 46, "type": "agent", "ts": 1795814044.271402, "agent": "low_vision", "status": "working", "action": "Checking keyboard semantics and target sizes", "journey": "website"}
+{"id": 47, "type": "agent", "ts": 1795814044.2865698, "agent": "elderly", "status": "working", "action": "Checked readability; smallest text is 12px and 17 text/control items have low contrast", "journey": "website"}
+{"id": 48, "type": "agent", "ts": 1795814044.2989182, "agent": "non_native", "status": "working", "action": "Checking keyboard semantics and target sizes", "journey": "website"}
+{"id": 49, "type": "agent", "ts": 1795814044.3138163, "agent": "power", "status": "working", "action": "Checking text size and control contrast", "journey": "website"}
+{"id": 50, "type": "agent", "ts": 1795814044.3271525, "agent": "low_vision", "status": "working", "action": "Traversing visible controls with Tab without activating them", "journey": "website"}
+{"id": 51, "type": "agent", "ts": 1795814044.3435996, "agent": "elderly", "status": "working", "action": "Checking keyboard semantics and target sizes", "journey": "website"}
+{"id": 52, "type": "agent", "ts": 1795814044.359116, "agent": "non_native", "status": "working", "action": "Checked 4 controls; 0 have non-native semantics and 1 are small", "journey": "website"}
+{"id": 53, "type": "agent", "ts": 1795814044.3786125, "agent": "power", "status": "working", "action": "Checked readability; smallest text is 12px and 17 text/control items have low contrast", "journey": "website"}
+{"id": 54, "type": "agent", "ts": 1795814044.3897128, "agent": "elderly", "status": "working", "action": "Checked 5 controls; 0 have non-native semantics and 1 are small", "journey": "website"}
+{"id": 55, "type": "agent", "ts": 1795814044.407647, "agent": "non_native", "status": "working", "action": "Checking image alternatives and page language", "journey": "website"}
+{"id": 56, "type": "agent", "ts": 1795814044.427592, "agent": "power", "status": "working", "action": "Checking keyboard semantics and target sizes", "journey": "website"}
+{"id": 57, "type": "agent", "ts": 1795814044.4515598, "agent": "power", "status": "working", "action": "Traversing visible controls with Tab without activating them", "journey": "website"}
+{"id": 58, "type": "agent", "ts": 1795814044.468614, "agent": "elderly", "status": "working", "action": "Checking image alternatives and page language", "journey": "website"}
+{"id": 59, "type": "agent", "ts": 1795814044.4978898, "agent": "elderly", "status": "working", "action": "Read-only checks complete; recorded 4 findings and saved a screenshot", "journey": "website"}
+{"id": 60, "type": "agent", "ts": 1795814044.8347178, "agent": "power", "status": "working", "action": "Checked 4 controls; 0 have non-native semantics and 1 are small", "journey": "website"}
+{"id": 61, "type": "agent", "ts": 1795814044.8536777, "agent": "power", "status": "working", "action": "Checking image alternatives and page language", "journey": "website"}
+{"id": 62, "type": "agent", "ts": 1795814044.874418, "agent": "power", "status": "working", "action": "Read-only checks complete; recorded 3 findings and saved a screenshot", "journey": "website"}
+{"id": 63, "type": "agent", "ts": 1795814044.9972622, "agent": "low_vision", "status": "working", "action": "Checked 5 controls; 0 have non-native semantics and 1 are small", "journey": "website"}
+{"id": 64, "type": "agent", "ts": 1795814045.005332, "agent": "low_vision", "status": "working", "action": "Checking image alternatives and page language", "journey": "website"}
+{"id": 65, "type": "agent", "ts": 1795814045.0123043, "agent": "low_vision", "status": "working", "action": "Read-only checks complete; recorded 4 findings and saved a screenshot", "journey": "website"}
+{"id": 66, "type": "progress", "ts": 1795814045.1731312, "progress": {"done": 1, "total": 5, "persona": "Harold", "journey": "website page 1 of 1", "phase": "Auditing pages"}}
+{"id": 67, "type": "agent", "ts": 1795814045.1798463, "agent": "elderly", "status": "working", "action": "Completed website page 1 of 1", "journey": "website"}
+{"id": 68, "type": "agent", "ts": 1795814045.1849616, "agent": "elderly", "status": "completed", "action": "Finished all journeys", "journey": ""}
+{"id": 69, "type": "progress", "ts": 1795814045.2104604, "progress": {"done": 2, "total": 5, "persona": "Dev", "journey": "website page 1 of 1", "phase": "Auditing pages"}}
+{"id": 70, "type": "agent", "ts": 1795814045.2182045, "agent": "power", "status": "working", "action": "Completed website page 1 of 1", "journey": "website"}
+{"id": 71, "type": "progress", "ts": 1795814045.2193937, "progress": {"done": 3, "total": 5, "persona": "Priya", "journey": "website page 1 of 1", "phase": "Auditing pages"}}
+{"id": 72, "type": "agent", "ts": 1795814045.22669, "agent": "power", "status": "completed", "action": "Finished all journeys", "journey": ""}
+{"id": 73, "type": "agent", "ts": 1795814045.2325835, "agent": "low_vision", "status": "working", "action": "Completed website page 1 of 1", "journey": "website"}
+{"id": 74, "type": "agent", "ts": 1795814045.2325835, "agent": "low_vision", "status": "completed", "action": "Finished all journeys", "journey": ""}
+{"id": 75, "type": "run", "ts": 1795814045.2439651, "status": "failed", "error": "[WinError 5] Access is denied: 'C:\\\\Users\\\\2000189404\\\\Downloads\\\\personalens\\\\personalens\\\\data\\\\.run_bbcaa55a.json.tmp' -> 'C:\\\\Users\\\\2000189404\\\\Downloads\\\\personalens\\\\personalens\\\\data\\\\run_bbcaa55a.json'"}

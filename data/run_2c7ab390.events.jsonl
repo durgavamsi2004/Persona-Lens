@@ -1,0 +1,21 @@
+{"agent": "narrator", "status": "waiting", "action": "Waiting for the first finding", "journey": "", "ts": 1795805786.5649693, "id": 1, "type": "agent"}
+{"agent": "analyst", "status": "waiting", "action": "Waiting for the persona agents", "journey": "", "ts": 1795805786.5649693, "id": 2, "type": "agent"}
+{"agent": "elderly", "status": "working", "action": "Starting the website journey", "journey": "website", "ts": 1795805786.5712285, "id": 3, "type": "agent"}
+{"agent": "first_time", "status": "working", "action": "Starting the website journey", "journey": "website", "ts": 1795805786.573378, "id": 4, "type": "agent"}
+{"agent": "low_vision", "status": "working", "action": "Starting the website journey", "journey": "website", "ts": 1795805786.6162035, "id": 5, "type": "agent"}
+{"agent": "non_native", "status": "working", "action": "Starting the website journey", "journey": "website", "ts": 1795805786.6189485, "id": 6, "type": "agent"}
+{"agent": "power", "status": "working", "action": "Starting the website journey", "journey": "website", "ts": 1795805786.6209702, "id": 7, "type": "agent"}
+{"agent": "low_vision", "status": "working", "action": "Opening the website for a read-only audit", "journey": "website", "ts": 1795805789.9677632, "id": 8, "type": "agent"}
+{"agent": "power", "status": "working", "action": "Opening the website for a read-only audit", "journey": "website", "ts": 1795805790.0004363, "id": 9, "type": "agent"}
+{"agent": "first_time", "status": "working", "action": "Opening the website for a read-only audit", "journey": "website", "ts": 1795805790.0115495, "id": 10, "type": "agent"}
+{"agent": "non_native", "status": "working", "action": "Opening the website for a read-only audit", "journey": "website", "ts": 1795805790.0135658, "id": 11, "type": "agent"}
+{"agent": "elderly", "status": "working", "action": "Opening the website for a read-only audit", "journey": "website", "ts": 1795805790.1883008, "id": 12, "type": "agent"}
+{"agent": "elderly", "status": "working", "action": "Completed read-only page checks", "journey": "website", "ts": 1795805796.5578847, "id": 13, "type": "agent"}
+{"agent": "elderly", "status": "working", "action": "Completed", "journey": "website", "ts": 1795805797.145095, "id": 14, "type": "agent"}
+{"agent": "elderly", "status": "completed", "action": "Finished all journeys", "journey": "", "ts": 1795805797.145095, "id": 15, "type": "agent"}
+{"agent": "non_native", "status": "working", "action": "Completed read-only page checks", "journey": "website", "ts": 1795805797.6346498, "id": 16, "type": "agent"}
+{"agent": "low_vision", "status": "working", "action": "Completed read-only page checks", "journey": "website", "ts": 1795805797.6934686, "id": 17, "type": "agent"}
+{"agent": "non_native", "status": "working", "action": "Completed", "journey": "website", "ts": 1795805797.7628105, "id": 18, "type": "agent"}
+{"agent": "non_native", "status": "completed", "action": "Finished all journeys", "journey": "", "ts": 1795805797.7628105, "id": 19, "type": "agent"}
+{"agent": "low_vision", "status": "working", "action": "Completed", "journey": "website", "ts": 1795805797.8296292, "id": 20, "type": "agent"}
+{"agent": "low_vision", "status": "completed", "action": "Finished all journeys", "journey": "", "ts": 1795805797.8296292, "id": 21, "type": "agent"}

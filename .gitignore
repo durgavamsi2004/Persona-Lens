@@ -1,0 +1,26 @@
+.venv/
+.venv312/
+__pycache__/
+*.py[cod]
+node_modules/
+dist/
+data/git --version
+.env
+.env.*
+!.env.example
+
+# Local browser and test artifacts
+.playwright-mcp/
+.pytest_cache/
+
+# Generated graph reports and cache
+graphify-out/
+
+# Local logs and coverage output
+*.log
+.coverage
+htmlcov/
+
+# OS metadata
+.DS_Store
+Thumbs.db
